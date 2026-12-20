@@ -1,0 +1,20 @@
+{
+  "active_trade": false,
+  "symbol": "",
+  "role": "",
+  "entry_px": 0.0,
+  "qty": 0.0,
+  "invested_usdt": 0.0,
+  "max_px": 0.0,
+  "trades_closed": 0,
+  "wins": 0,
+  "losses": 0,
+  "consecutive_sl": 0,
+  "initial_equity": 0.0,
+  "peak_equity": 0.0,
+  "current_mdd": 0.0,
+  "kill_switch": false,
+  "kill_reason": "",
+  "entry_signal_candle_open_time": null,
+  "last_entry_signal_open_time_by_symbol": {}
+}
